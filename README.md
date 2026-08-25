@@ -199,9 +199,8 @@ Multi-Modal-Input-Layer/
 # ⚙️ Installation
 
 ```bash
-git clone https://github.com/Aagam124/Multi-Modal-Input-Layer-for-ai-enterprise-system-.git
-
-cd Multi-Modal-Input-Layer
+git clone https://github.com/Aagam124/Multi-Modal-Input-Layer-for-Enterprise-AI-Systems.git
+cd Multi-Modal-Input-Layer-for-Enterprise-AI-Systems
 
 pip install -r requirements.txt
 ```
