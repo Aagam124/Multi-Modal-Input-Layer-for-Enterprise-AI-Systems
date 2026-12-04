@@ -1,6 +1,6 @@
 # Multi-Modal Input Layer for Agentic AI
 
-> Enterprise-grade preprocessing framework developed during the **Jio Platforms Limited – AI SDLC Transformation Internship**.
+> A modular, enterprise-oriented preprocessing framework that standardizes multi-modal inputs before they reach an AI agent.
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
@@ -15,7 +15,7 @@ The **Multi-Modal Input Layer** is a modular preprocessing framework that standa
 
 Rather than allowing the AI model to directly process raw files, the framework validates, classifies, preprocesses, and converts every supported input into a **standardized JSON schema**, ensuring consistency, scalability, and maintainability across the pipeline.
 
-The project demonstrates enterprise software design principles including modular architecture, intelligent routing, schema standardization, robust error handling, and seamless AI integration.
+The project demonstrates software design principles including modular architecture, intelligent routing, schema standardization, robust error handling, and seamless AI integration.
 
 ---
 
@@ -262,16 +262,6 @@ python tests/test_pipeline.py
 - Retrieval-Augmented Generation (RAG)
 - Cloud deployment
 - Real-time monitoring dashboard
-
----
-
-# 👨‍💻 Internship Information
-
-**Organization:** Jio Platforms Limited
-
-**Domain:** AI SDLC Transformation
-
-**Project:** Multi-Modal Input Layer for Agentic AI
 
 ---
 
